@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Hub - Полное руководство по UX/UI дизайну</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    
+    <!-- Общие стили -->
+    <link rel="stylesheet" href="css/common.css">
+    
+    <!-- Кнопки навигации по секциям -->
+    <link rel="stylesheet" href="css/section-nav.css">
+    
+    <!-- Стили разделов -->
+    <link rel="stylesheet" href="css/sections/01-hero.css">
+    <link rel="stylesheet" href="css/sections/02-stats.css">
+    <link rel="stylesheet" href="css/sections/03-html-basics.css">
+    <link rel="stylesheet" href="css/sections/04-css-basics.css">
+    <link rel="stylesheet" href="css/sections/05-javascript-basics.css">
+    <link rel="stylesheet" href="css/sections/06-frameworks.css">
+    <link rel="stylesheet" href="css/sections/07-tools.css">
+    <link rel="stylesheet" href="css/sections/08-best-practices.css">
+    
+    <!-- Футер -->
+    <link rel="stylesheet" href="css/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <!-- Кнопки навигации по секциям -->
+    <div class="section-nav" id="section-nav">
+        <button class="section-nav__btn section-nav__btn--up" id="nav-up" title="Предыдущая секция">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        <button class="section-nav__btn section-nav__btn--down" id="nav-down" title="Следующая секция">
+            <i class="fas fa-chevron-down"></i>
+        </button>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__logo">
+                <i class="fas fa-paint-brush"></i>
+                <span>Design Hub</span>
+            </div>
+            <div class="navbar__menu" id="js-nav-menu">
+                <a href="#home" class="navbar__link navbar__link--active">Главная</a>
+                
+                <div class="navbar__dropdown">
+                    <a href="#ux-basics" class="navbar__link navbar__dropdown-toggle">
+                        UX Основы <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="navbar__dropdown-menu">
+                        <a href="#ux-basics" class="navbar__dropdown-link">
+                            <i class="fas fa-user-friends"></i>
+                            <span>UX Дизайн</span>
+                        </a>
+                        <a href="#user-research" class="navbar__dropdown-link">
+                            <i class="fas fa-search"></i>
+                            <span>Исследования</span>
+                        </a>
+                        <a href="#wireframing" class="navbar__dropdown-link">
+                            <i class="fas fa-sitemap"></i>
+                            <span>Вайрфрейминг</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="navbar__dropdown">
+                    <a href="#ui-basics" class="navbar__link navbar__dropdown-toggle">
+                        UI Основы <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="navbar__dropdown-menu">
+                        <a href="#ui-basics" class="navbar__dropdown-link">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>UI Дизайн</span>
+                        </a>
+                        <a href="#typography" class="navbar__dropdown-link">
+                            <i class="fas fa-font"></i>
+                            <span>Типографика</span>
+                        </a>
+                        <a href="#color-theory" class="navbar__dropdown-link">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Цвет</span>
+                        </a>
+                        <a href="#composition" class="navbar__dropdown-link">
+                            <i class="fas fa-th"></i>
+                            <span>Композиция</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="navbar__dropdown">
+                    <a href="#tools" class="navbar__link navbar__dropdown-toggle">
+                        Инструменты <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="navbar__dropdown-menu">
+                        <a href="#tools" class="navbar__dropdown-link">
+                            <i class="fas fa-tools"></i>
+                            <span>Дизайн-инструменты</span>
+                        </a>
+                        <a href="#accessibility" class="navbar__dropdown-link">
+                            <i class="fas fa-universal-access"></i>
+                            <span>Доступность</span>
+                        </a>
+                        <a href="#best-practices" class="navbar__dropdown-link">
+                            <i class="fas fa-star"></i>
+                            <span>Лучшие практики</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="navbar__toggle" id="js-nav-toggle">
+                <span class="navbar__bar"></span>
+                <span class="navbar__bar"></span>
+                <span class="navbar__bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero секция -->
+    <section id="home" class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="hero__title--gradient">UX/UI Дизайн</span>
+                    <br>Полное руководство
+                </h1>
+                <p class="hero__subtitle">
+                    Изучите искусство создания интуитивных и красивых интерфейсов. От основ пользовательского опыта до продвинутых техник визуального дизайна. 
+                    Полный курс с практическими примерами и принципами.
+                </p>
+                <div class="hero__buttons">
+                    <a href="#ux-basics" class="btn btn--primary">
+                        <i class="fas fa-play"></i>
+                        Начать изучение
+                    </a>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__card hero__card--1">
+                    <i class="fas fa-user-friends"></i>
+                    <span>UX Дизайн</span>
+                </div>
+                <div class="hero__card hero__card--2">
+                    <i class="fas fa-paint-brush"></i>
+                    <span>UI Дизайн</span>
+                </div>
+                <div class="hero__card hero__card--3">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Интерфейсы</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats">
+        <div class="stats__container">
+            <div class="stats__grid">
+                <div class="stats__item">
+                    <div class="stats__number">12</div>
+                    <div class="stats__label">Секций</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number">10+</div>
+                    <div class="stats__label">Тем</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number">100%</div>
+                    <div class="stats__label">Практика</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number">50+</div>
+                    <div class="stats__label">Принципов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: UX Основы -->
+    <section id="ux-basics" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h2 class="main-card__title">UX Дизайн - Основы</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>UX (User Experience)</strong> — это опыт пользователя при взаимодействии с продуктом или услугой.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        UX дизайн фокусируется на том, как пользователь чувствует себя при использовании продукта. Цель — создать интуитивный, эффективный и приятный опыт взаимодействия.
+                    </p>
+                    
+                    <h3>Ключевые принципы UX:</h3>
+                    <ul>
+                        <li><strong>Пользователь в центре</strong> - все решения принимаются с учетом потребностей пользователя</li>
+                        <li><strong>Простота</strong> - интерфейс должен быть интуитивно понятным</li>
+                        <li><strong>Консистентность</strong> - единообразие элементов и поведения</li>
+                        <li><strong>Обратная связь</strong> - пользователь должен понимать результат своих действий</li>
+                        <li><strong>Ошибки и их предотвращение</strong> - дизайн должен минимизировать возможность ошибок</li>
+                    </ul>
+                    
+                    <h3>Процесс UX дизайна:</h3>
+                    <ul>
+                        <li><strong>Исследование</strong> - изучение пользователей, их потребностей и поведения</li>
+                        <li><strong>Анализ</strong> - определение проблем и возможностей</li>
+                        <li><strong>Проектирование</strong> - создание вайрфреймов и прототипов</li>
+                        <li><strong>Тестирование</strong> - проверка решений с реальными пользователями</li>
+                        <li><strong>Итерация</strong> - постоянное улучшение на основе обратной связи</li>
+                    </ul>
+                    
+                    <h3>Методы UX исследования:</h3>
+                    <ul>
+                        <li>Интервью с пользователями</li>
+                        <li>Опросы и анкетирование</li>
+                        <li>Наблюдение за поведением</li>
+                        <li>Анализ аналитики</li>
+                        <li>A/B тестирование</li>
+                        <li>Карты эмпатии и персон</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Исследования пользователей -->
+    <section id="user-research" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h2 class="main-card__title">Исследования Пользователей</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>User Research</strong> — систематическое изучение целевой аудитории для понимания их потребностей, мотивации и поведения.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Исследования пользователей — основа качественного UX дизайна. Без понимания пользователей невозможно создать продукт, который действительно решает их проблемы.
+                    </p>
+                    
+                    <h3>Типы исследований:</h3>
+                    <ul>
+                        <li><strong>Качественные</strong> - интервью, фокус-группы, наблюдение (почему пользователи так поступают)</li>
+                        <li><strong>Количественные</strong> - опросы, аналитика, A/B тесты (сколько пользователей так поступают)</li>
+                        <li><strong>Поведенческие</strong> - наблюдение за действиями пользователей</li>
+                        <li><strong>Отношенческие</strong> - изучение мнений и предпочтений</li>
+                    </ul>
+                    
+                    <h3>Методы исследования:</h3>
+                    <ul>
+                        <li><strong>Интервью</strong> - глубокие беседы один на один</li>
+                        <li><strong>Опросы</strong> - массовый сбор данных</li>
+                        <li><strong>Наблюдение</strong> - изучение поведения в естественной среде</li>
+                        <li><strong>Usability тестирование</strong> - проверка удобства использования</li>
+                        <li><strong>Карты путешествия</strong> - визуализация опыта пользователя</li>
+                        <li><strong>Персоны</strong> - создание образов целевых пользователей</li>
+                    </ul>
+                    
+                    <h3>Что изучать:</h3>
+                    <ul>
+                        <li>Демографические данные (возраст, пол, профессия)</li>
+                        <li>Цели и мотивация</li>
+                        <li>Проблемы и боли</li>
+                        <li>Поведенческие паттерны</li>
+                        <li>Технические навыки</li>
+                        <li>Контекст использования</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Вайрфрейминг -->
+    <section id="wireframing" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h2 class="main-card__title">Вайрфрейминг и Прототипирование</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>Вайрфреймы</strong> — схематичное представление интерфейса без визуального дизайна, фокусирующееся на структуре и функциональности.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Вайрфреймы помогают определить структуру, иерархию и расположение элементов до начала визуального дизайна. Это позволяет быстро тестировать идеи и вносить изменения.
+                    </p>
+                    
+                    <h3>Уровни детализации:</h3>
+                    <ul>
+                        <li><strong>Low-fidelity</strong> - быстрые наброски, схематичные чертежи</li>
+                        <li><strong>Mid-fidelity</strong> - более детальные схемы с размерами и расположением</li>
+                        <li><strong>High-fidelity</strong> - детальные макеты, близкие к финальному дизайну</li>
+                    </ul>
+                    
+                    <h3>Что включать в вайрфреймы:</h3>
+                    <ul>
+                        <li>Структуру страницы и расположение элементов</li>
+                        <li>Иерархию информации</li>
+                        <li>Навигацию и потоки пользователя</li>
+                        <li>Функциональные элементы (кнопки, формы)</li>
+                        <li>Размеры и отступы</li>
+                        <li>Примечания и комментарии</li>
+                    </ul>
+                    
+                    <h3>Прототипирование:</h3>
+                    <ul>
+                        <li><strong>Статичные прототипы</strong> - изображения экранов</li>
+                        <li><strong>Интерактивные прототипы</strong> - кликабельные макеты</li>
+                        <li><strong>HTML прототипы</strong> - работающие в браузере</li>
+                        <li>Прототипы помогают тестировать взаимодействия до разработки</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: UI Основы -->
+    <section id="ui-basics" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h2 class="main-card__title">UI Дизайн - Основы</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>UI (User Interface)</strong> — визуальная часть интерфейса, с которой взаимодействует пользователь.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        UI дизайн фокусируется на визуальной эстетике и стиле интерфейса. Хороший UI дизайн делает продукт не только красивым, но и функциональным и понятным.
+                    </p>
+                    
+                    <h3>Основные элементы UI:</h3>
+                    <ul>
+                        <li><strong>Кнопки</strong> - призывы к действию, должны быть заметными и понятными</li>
+                        <li><strong>Формы</strong> - поля ввода с четкими метками и подсказками</li>
+                        <li><strong>Навигация</strong> - меню, хлебные крошки, пагинация</li>
+                        <li><strong>Иконки</strong> - визуальные символы для быстрого понимания</li>
+                        <li><strong>Карточки</strong> - контейнеры для группировки информации</li>
+                        <li><strong>Модальные окна</strong> - всплывающие элементы для важных действий</li>
+                    </ul>
+                    
+                    <h3>Принципы визуального дизайна:</h3>
+                    <ul>
+                        <li><strong>Иерархия</strong> - важные элементы должны выделяться</li>
+                        <li><strong>Контраст</strong> - различия для привлечения внимания</li>
+                        <li><strong>Баланс</strong> - равномерное распределение элементов</li>
+                        <li><strong>Пропорции</strong> - правильные соотношения размеров</li>
+                        <li><strong>Ритм</strong> - повторяющиеся паттерны для единства</li>
+                        <li><strong>Единство</strong> - согласованность всех элементов</li>
+                    </ul>
+                    
+                    <h3>Компоненты дизайн-системы:</h3>
+                    <ul>
+                        <li>Цветовая палитра</li>
+                        <li>Типографическая система</li>
+                        <li>Библиотека компонентов</li>
+                        <li>Стили иконок</li>
+                        <li>Правила использования</li>
+                        <li>Гайдлайны по анимациям</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Типографика -->
+    <section id="typography" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-font"></i>
+                    </div>
+                    <h2 class="main-card__title">Типографика</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>Типографика</strong> — искусство и техника оформления текста для обеспечения читаемости и визуальной привлекательности.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Типографика — один из самых важных аспектов UI дизайна. Правильно подобранные шрифты и их использование значительно улучшают читаемость и восприятие информации.
+                    </p>
+                    
+                    <h3>Основные понятия:</h3>
+                    <ul>
+                        <li><strong>Шрифтовая семья</strong> - набор гарнитур (serif, sans-serif, monospace)</li>
+                        <li><strong>Кегль</strong> - размер шрифта (обычно 14-16px для основного текста)</li>
+                        <li><strong>Межстрочный интервал</strong> - line-height (рекомендуется 1.5-1.6)</li>
+                        <li><strong>Межбуквенный интервал</strong> - letter-spacing</li>
+                        <li><strong>Насыщенность</strong> - font-weight (regular, medium, bold)</li>
+                    </ul>
+                    
+                    <h3>Типографическая иерархия:</h3>
+                    <ul>
+                        <li><strong>H1</strong> - главный заголовок (32-48px)</li>
+                        <li><strong>H2</strong> - подзаголовки секций (24-32px)</li>
+                        <li><strong>H3</strong> - заголовки подразделов (20-24px)</li>
+                        <li><strong>Body</strong> - основной текст (14-16px)</li>
+                        <li><strong>Small</strong> - вспомогательный текст (12-14px)</li>
+                        <li><strong>Caption</strong> - подписи и метки (10-12px)</li>
+                    </ul>
+                    
+                    <h3>Принципы хорошей типографики:</h3>
+                    <ul>
+                        <li>Ограничьте количество шрифтов (1-2 максимум)</li>
+                        <li>Используйте контраст размеров для иерархии</li>
+                        <li>Обеспечьте достаточный контраст с фоном</li>
+                        <li>Соблюдайте оптимальную длину строки (50-75 символов)</li>
+                        <li>Используйте правильные межстрочные интервалы</li>
+                        <li>Выравнивайте текст по левому краю для длинных текстов</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Цвет -->
+    <section id="color-theory" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h2 class="main-card__title">Цвет в Дизайне</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>Цвет</strong> — мощный инструмент коммуникации, который влияет на эмоции, восприятие и поведение пользователей.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Правильное использование цвета помогает создать нужную атмосферу, передать бренд и улучшить пользовательский опыт. Цвет также играет важную роль в доступности интерфейсов.
+                    </p>
+                    
+                    <h3>Цветовые модели:</h3>
+                    <ul>
+                        <li><strong>RGB</strong> - для экранов (Red, Green, Blue)</li>
+                        <li><strong>HEX</strong> - шестнадцатеричное представление цвета</li>
+                        <li><strong>HSL</strong> - Hue (оттенок), Saturation (насыщенность), Lightness (яркость)</li>
+                        <li><strong>CMYK</strong> - для печати</li>
+                    </ul>
+                    
+                    <h3>Цветовые схемы:</h3>
+                    <ul>
+                        <li><strong>Монохромная</strong> - оттенки одного цвета</li>
+                        <li><strong>Аналоговая</strong> - соседние цвета на цветовом круге</li>
+                        <li><strong>Комплементарная</strong> - противоположные цвета</li>
+                        <li><strong>Триада</strong> - три равноудаленных цвета</li>
+                        <li><strong>Тетрада</strong> - четыре цвета, образующие прямоугольник</li>
+                    </ul>
+                    
+                    <h3>Психология цвета:</h3>
+                    <ul>
+                        <li><strong>Красный</strong> - энергия, страсть, срочность, опасность</li>
+                        <li><strong>Синий</strong> - доверие, спокойствие, профессионализм</li>
+                        <li><strong>Зеленый</strong> - природа, рост, успех, безопасность</li>
+                        <li><strong>Желтый</strong> - оптимизм, внимание, предупреждение</li>
+                        <li><strong>Фиолетовый</strong> - креативность, роскошь, мистика</li>
+                        <li><strong>Оранжевый</strong> - энтузиазм, дружелюбие, активность</li>
+                    </ul>
+                    
+                    <h3>Доступность цвета:</h3>
+                    <ul>
+                        <li>Минимальный контраст текста и фона: 4.5:1 (WCAG AA)</li>
+                        <li>Для крупного текста: 3:1</li>
+                        <li>Не полагайтесь только на цвет для передачи информации</li>
+                        <li>Учитывайте дальтонизм (8% мужчин)</li>
+                        <li>Используйте инструменты проверки контраста</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Композиция -->
+    <section id="composition" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <h2 class="main-card__title">Композиция и Макет</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                    <p class="lead">
+                            <strong>Композиция</strong> — расположение элементов на странице для создания визуально приятного и функционального интерфейса.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Хорошая композиция направляет взгляд пользователя, создает визуальную иерархию и делает интерфейс понятным и приятным для использования.
+                    </p>
+                    
+                    <h3>Принципы композиции:</h3>
+                    <ul>
+                        <li><strong>Правило третей</strong> - разделение на 9 равных частей для размещения важных элементов</li>
+                        <li><strong>Золотое сечение</strong> - пропорция 1:1.618 для гармоничных соотношений</li>
+                        <li><strong>Визуальная иерархия</strong> - размер, цвет, контраст для выделения важного</li>
+                        <li><strong>Баланс</strong> - симметричный или асимметричный</li>
+                        <li><strong>Пропорции</strong> - правильные соотношения размеров</li>
+                        <li><strong>Белое пространство</strong> - пустое пространство для отдыха глаз</li>
+                    </ul>
+                    
+                    <h3>Системы сеток:</h3>
+                    <ul>
+                        <li><strong>12-колоночная сетка</strong> - стандарт для веб-дизайна</li>
+                        <li><strong>8px сетка</strong> - базовая единица для отступов и размеров</li>
+                        <li><strong>Модульная сетка</strong> - для сложных макетов</li>
+                        <li>Сетки обеспечивают консистентность и порядок</li>
+                    </ul>
+                    
+                    <h3>Паттерны макетов:</h3>
+                    <ul>
+                        <li><strong>F-паттерн</strong> - для текстового контента</li>
+                        <li><strong>Z-паттерн</strong> - для страниц с призывом к действию</li>
+                        <li><strong>Карточки</strong> - для контента с равной важностью</li>
+                        <li><strong>Магазин</strong> - для каталогов и списков</li>
+                        <li><strong>Dashboard</strong> - для информационных панелей</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Инструменты -->
+    <section id="tools" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h2 class="main-card__title">Инструменты Дизайнера</h2>
+                </div>
+                <div class="main-card__content">
+                    <p class="lead">
+                        Современные инструменты значительно ускоряют процесс дизайна и позволяют создавать профессиональные интерфейсы.
+                    </p>
+                    
+                    <h3>Популярные инструменты дизайна:</h3>
+                    <ul>
+                        <li><strong>Figma</strong> - облачный редактор, стандарт индустрии</li>
+                        <li><strong>Sketch</strong> - для Mac, мощный инструмент для UI</li>
+                        <li><strong>Adobe XD</strong> - часть Creative Cloud, хорош для прототипов</li>
+                        <li><strong>Framer</strong> - для интерактивных прототипов</li>
+                        <li><strong>InVision</strong> - для прототипирования и коллаборации</li>
+                        <li><strong>Principle</strong> - для анимаций интерфейсов</li>
+                    </ul>
+                    
+                    <h3>Инструменты для исследований:</h3>
+                    <ul>
+                        <li><strong>Miro/Mural</strong> - для воркшопов и мозговых штурмов</li>
+                        <li><strong>Hotjar</strong> - анализ поведения пользователей</li>
+                        <li><strong>Google Analytics</strong> - веб-аналитика</li>
+                        <li><strong>UserTesting</strong> - платформа для тестирования</li>
+                        <li><strong>Optimal Workshop</strong> - инструменты для UX исследований</li>
+                    </ul>
+                    
+                    <h3>Полезные ресурсы:</h3>
+                    <ul>
+                        <li><strong>Dribbble/Behance</strong> - портфолио и вдохновение</li>
+                        <li><strong>UI Movement</strong> - примеры интерфейсов</li>
+                        <li><strong>Material Design / Human Interface Guidelines</strong> - гайдлайны</li>
+                        <li><strong>Coolors</strong> - генератор цветовых палитр</li>
+                        <li><strong>Unsplash/Pexels</strong> - бесплатные изображения</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Доступность -->
+    <section id="accessibility" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-universal-access"></i>
+                    </div>
+                    <h2 class="main-card__title">Доступность (A11y)</h2>
+                </div>
+                <div class="main-card__content">
+                    <div class="definition-box">
+                        <p class="lead">
+                            <strong>Доступность</strong> — практика создания интерфейсов, которые могут использовать люди с различными способностями и ограничениями.
+                        </p>
+                    </div>
+                    
+                    <p>
+                        Доступный дизайн — это не только этическая необходимость, но и юридическое требование во многих странах. Инклюзивный дизайн улучшает опыт для всех пользователей.
+                    </p>
+                    
+                    <h3>WCAG принципы:</h3>
+                    <ul>
+                        <li><strong>Воспринимаемость</strong> - информация должна быть представлена так, чтобы пользователи могли её воспринимать</li>
+                        <li><strong>Управляемость</strong> - компоненты интерфейса должны быть управляемы</li>
+                        <li><strong>Понятность</strong> - информация и операции должны быть понятны</li>
+                        <li><strong>Надежность</strong> - контент должен быть достаточно надежным для работы с различными технологиями</li>
+                    </ul>
+                    
+                    <h3>Практики доступности:</h3>
+                    <ul>
+                        <li>Достаточный цветовой контраст (минимум 4.5:1)</li>
+                        <li>Альтернативный текст для изображений</li>
+                        <li>Клавиатурная навигация</li>
+                        <li>Семантический HTML</li>
+                        <li>Фокус-индикаторы для интерактивных элементов</li>
+                        <li>Подписи к формам и сообщения об ошибках</li>
+                        <li>Масштабируемый текст (до 200%)</li>
+                    </ul>
+                    
+                    <h3>Инструменты проверки:</h3>
+                    <ul>
+                        <li>WAVE - веб-доступность</li>
+                        <li>axe DevTools - расширение для браузера</li>
+                        <li>Lighthouse - встроен в Chrome DevTools</li>
+                        <li>Color Contrast Analyzer</li>
+                        <li>Screen readers (NVDA, JAWS, VoiceOver)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция: Лучшие практики -->
+    <section id="best-practices" class="content-section">
+        <div class="main-content__container">
+            <div class="main-card">
+                <div class="main-card__header">
+                    <div class="main-card__icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h2 class="main-card__title">Лучшие Практики UX/UI</h2>
+                </div>
+                <div class="main-card__content">
+                    <p class="lead">
+                        Следование проверенным практикам помогает создавать качественные интерфейсы, которые нравятся пользователям и решают их задачи.
+                    </p>
+                    
+                    <h3>Принципы UX дизайна:</h3>
+                    <ul>
+                        <li><strong>Пользователь в центре</strong> - все решения принимаются с учетом пользователя</li>
+                        <li><strong>Простота</strong> - убирайте лишнее, оставляйте только необходимое</li>
+                        <li><strong>Консистентность</strong> - одинаковые элементы ведут себя одинаково</li>
+                        <li><strong>Обратная связь</strong> - пользователь всегда должен понимать, что происходит</li>
+                        <li><strong>Предотвращение ошибок</strong> - лучше предотвратить, чем исправлять</li>
+                        <li><strong>Видимость системы</strong> - пользователь должен видеть состояние системы</li>
+                    </ul>
+                    
+                    <h3>Правила UI дизайна:</h3>
+                    <ul>
+                        <li><strong>Визуальная иерархия</strong> - важное должно выделяться</li>
+                        <li><strong>Белое пространство</strong> - не бойтесь пустоты, она помогает восприятию</li>
+                        <li><strong>Выравнивание</strong> - элементы должны быть выровнены по сетке</li>
+                        <li><strong>Контраст</strong> - используйте для привлечения внимания</li>
+                        <li><strong>Повторение</strong> - повторяющиеся элементы создают единство</li>
+                        <li><strong>Пропорции</strong> - соблюдайте правильные соотношения</li>
+                    </ul>
+                    
+                    <h3>Мобильный дизайн:</h3>
+                    <ul>
+                        <li>Минимальный размер тач-таргетов: 44x44px</li>
+                        <li>Адаптивный дизайн для всех размеров экранов</li>
+                        <li>Оптимизация для одной руки</li>
+                        <li>Быстрая загрузка и производительность</li>
+                        <li>Учет различных ориентаций экрана</li>
+                    </ul>
+                    
+                    <h3>Рабочий процесс:</h3>
+                    <ul>
+                        <li>Начинайте с исследований и понимания пользователей</li>
+                        <li>Создавайте вайрфреймы перед визуальным дизайном</li>
+                        <li>Тестируйте с реальными пользователями</li>
+                        <li>Итерируйте на основе обратной связи</li>
+                        <li>Документируйте решения и создавайте дизайн-систему</li>
+                        <li>Сотрудничайте с разработчиками с самого начала</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>Design Hub</span>
+                    </div>
+                    <p>
+                        Полное руководство по UX/UI дизайну. Изучите основы пользовательского опыта, визуального дизайна, типографики, цвета и современные инструменты.
+                    </p>
+                </div>
+                <div class="footer__section">
+                    <h4>UX Разделы</h4>
+                    <ul>
+                        <li><a href="#ux-basics">UX Дизайн</a></li>
+                        <li><a href="#user-research">Исследования</a></li>
+                        <li><a href="#wireframing">Вайрфрейминг</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4>UI Разделы</h4>
+                    <ul>
+                        <li><a href="#ui-basics">UI Дизайн</a></li>
+                        <li><a href="#typography">Типографика</a></li>
+                        <li><a href="#color-theory">Цвет</a></li>
+                        <li><a href="#composition">Композиция</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4>Практика</h4>
+                    <ul>
+                        <li><a href="#tools">Инструменты</a></li>
+                        <li><a href="#accessibility">Доступность</a></li>
+                        <li><a href="#best-practices">Лучшие практики</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Design Hub. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
